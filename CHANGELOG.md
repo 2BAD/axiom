@@ -7,6 +7,14 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [2.1.1]
+
+### Changed
+
+- Toolchain maintenance: oxlint 1.95, oxfmt 0.80, Vitest 5, pnpm 12.
+
+The exported config is unchanged from 2.1.0. No rules were added, removed, or re-severed, and the `oxlint >= 1.60` peer range still applies.
+
 ## [2.1.0]
 
 ### Changed
