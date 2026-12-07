@@ -57,22 +57,22 @@
     "@types/node": "26.6.11",
     "@vitest/coverage-v8": "5.1.2",
     "npm-run-all2": "9.1.0",
-    "oxfmt": "0.80.0",
-    "oxlint": "1.95.0",
+    "oxfmt": "0.81.0",
+    "oxlint": "1.96.0",
     "publint": "0.3.25",
-    "tsdown": "0.23.7",
+    "tsdown": "0.23.8",
     "typescript": "7.0.2",
     "vitest": "5.1.2"
   },
   "peerDependencies": {
     "oxlint": ">= 1.60"
   },
-  "packageManager": "pnpm@12.23.0",
+  "packageManager": "pnpm@12.26.0",
   "engines": {
     "node": ">=24"
   },
   "volta": {
-    "node": "26.13.1",
-    "pnpm": "12.23.0"
+    "node": "26.14.0",
+    "pnpm": "12.26.0"
   }
 }
